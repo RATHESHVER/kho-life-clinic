@@ -1,64 +1,108 @@
+import {
+  FaSpa,
+  FaHeartbeat,
+  FaLeaf,
+  FaHandPaper,
+  FaNotesMedical
+} from "react-icons/fa"
+
 export default function Services() {
-  const services = [
-    {
-      title: "Acupuncture",
-      desc: "Traditional therapy using fine needles to stimulate specific points in the body to relieve pain, improve blood circulation and restore natural energy balance."
-    },
-    {
-      title: "Physiotherapy",
-      desc: "Scientific physical treatments that help in recovery from injuries, joint pain, muscle stiffness and improve body mobility."
-    },
-    {
-      title: "Reflexology",
-      desc: "Pressure therapy applied to specific points in the feet and hands that correspond to organs of the body to improve overall health."
-    },
-    {
-      title: "Cupping Therapy",
-      desc: "A traditional therapy using suction cups to improve blood flow, reduce muscle tension and promote healing."
-    },
-    {
-      title: "Magneto Therapy",
-      desc: "Treatment using magnetic fields to improve blood circulation, reduce inflammation and relieve chronic pain."
-    },
-    {
-      title: "Sujok Therapy",
-      desc: "A Korean therapy that stimulates points in the hands and feet to activate the body's natural healing system."
-    },
-    {
-      title: "Moxa Therapy",
-      desc: "Heat therapy using herbal moxa sticks to stimulate acupuncture points and improve energy flow."
-    },
-    {
-      title: "Diet Charts",
-      desc: "Personalized diet and nutrition plans designed to improve immunity, energy levels and long-term health."
-    }
-  ]
 
-  return (
-    <section id="services" className="py-16 bg-gray-100">
+return (
 
-      <h2 className="text-4xl font-bold text-center mb-12 text-gray-800">
-        Our Services
-      </h2>
+<section id="services" className="py-20 bg-white">
 
-      <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+<h2 className="text-4xl font-bold text-center mb-12 text-gray-800">
+Our Treatments
+</h2>
 
-        {services.map((service, index) => (
-          <div key={index} className="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+<div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-10 px-6">
 
-            <h3 className="text-xl font-semibold mb-3 text-green-700">
-              {service.title}
-            </h3>
+{/* Acupuncture */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaSpa className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Acupuncture</h3>
+<p className="mt-2 text-gray-600">
+Traditional therapy using fine needles to restore body energy balance.
+</p>
+</div>
 
-            <p className="text-gray-600">
-              {service.desc}
-            </p>
+{/* Physiotherapy */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaHeartbeat className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Physiotherapy</h3>
+<p className="mt-2 text-gray-600">
+Improves mobility, reduces joint pain and supports injury recovery.
+</p>
+</div>
 
-          </div>
-        ))}
+{/* Cupping Therapy */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaSpa className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Cupping Therapy</h3>
+<p className="mt-2 text-gray-600">
+Improves blood circulation and relieves muscle tension.
+</p>
+</div>
 
-      </div>
+{/* Reflexology */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaLeaf className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Reflexology</h3>
+<p className="mt-2 text-gray-600">
+Pressure therapy applied to feet and hands to improve organ function.
+</p>
+</div>
 
-    </section>
-  )
+{/* Acupressure */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaHandPaper className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Acupressure</h3>
+<p className="mt-2 text-gray-600">
+Finger pressure therapy that relieves pain and balances body energy.
+</p>
+</div>
+
+{/* Sujok Therapy */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaNotesMedical className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Sujok Therapy</h3>
+<p className="mt-2 text-gray-600">
+Korean therapy stimulating points in hands and feet to activate healing.
+</p>
+</div>
+
+{/* Magneto Therapy */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaHeartbeat className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Magneto Therapy</h3>
+<p className="mt-2 text-gray-600">
+Magnetic therapy improves circulation and relieves chronic pain.
+</p>
+</div>
+
+{/* Diet Charts */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaLeaf className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Diet Charts</h3>
+<p className="mt-2 text-gray-600">
+Personalized diet plans for weight management and better health.
+</p>
+</div>
+
+{/* Steam Bath */}
+<div className="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-2 transition text-center">
+<FaSpa className="text-green-600 text-4xl mx-auto mb-4"/>
+<h3 className="font-semibold text-lg text-gray-800">Steam Bath</h3>
+<p className="mt-2 text-gray-600">
+Steam therapy helps detoxify the body, improve circulation and relax muscles.
+</p>
+</div>
+
+</div>
+
+</section>
+
+)
+
 }

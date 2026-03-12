@@ -7,7 +7,9 @@ export default function Gallery() {
     "/team1.jpeg",
     "/team2.png",
     "/service1.jpeg",
-    "/service2.jpeg"
+    "/service2.jpeg",
+    "/team3.jpeg",
+    "/team4.jpeg"
   ]
 
   const [selected, setSelected] = useState(null)
