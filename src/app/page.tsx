@@ -11,7 +11,6 @@ import Footer from "../components/Footer"
 import WhatsappButton from "../components/WhatsappButton"
 import Updates from "../components/Updates"
 import Conditions from "../components/Conditions"
-import ClinicVideo from "../components/ClinicVideo"
 import Instagram from "../components/Instagram"
 
 export default function Home() {
